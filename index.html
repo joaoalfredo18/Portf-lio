@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>João Alfredo | Desenvolvedor Web</title>
+
+  <!-- Ícones -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css"
+  />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Partículas -->
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.11.1/tsparticles.bundle.min.js"></script>
+</head>
+
+<body>
+  <!-- Fundo animado -->
+  <div id="particles-js"></div>
+
+  <!-- Cabeçalho -->
+  <header class="header">
+    <div class="container">
+      <img src="./assets/images/Imagem do WhatsApp de 2025-10-22 à(s) 01.19.01_3ead1082.jpg" alt="Foto de João Alfredo" class="profile-photo" />
+      <div class="intro">
+        <h1>João Alfredo</h1>
+        <h3>Desenvolvedor Web | Analista de Sistemas</h3>
+        <p>Transformando ideias em experiências digitais modernas.</p>
+      </div>
+    </div>
+
+    <nav class="navbar">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Sobre -->
+    <section id="sobre" class="section">
+      <div class="container sobre-container">
+        <img src="assets/images/IMG_6850.jpeg" alt="Foto profissional" class="sobre-img" />
+        <div class="sobre-texto">
+          <h2>Sobre mim</h2>
+          <p>
+            Olá! Sou <strong>João Alfredo</strong>, desenvolvedor web com 17 anos, apaixonado por tecnologia desde os 12.
+            Concluí o ensino médio aos 16 e atualmente curso
+            <strong>Análise e Desenvolvimento de Sistemas</strong> pela Uniruy Wyden, além de Desenvolvimento Web e Apps Mobile pela <strong>DaxCode</strong>.
+          </p>
+          <p>
+            Busco sempre unir <strong>design moderno</strong> e <strong>eficiência técnica</strong> para criar soluções digitais
+            impactantes e funcionais.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projetos" class="section bg-light">
+      <div class="container">
+        <h2>Projetos</h2>
+        <div class="projetos-grid">
+          <div class="card">
+            <a href="https://joaoalfredo18.github.io/HYYahweh/" target="_blank">
+              <img src="./assets/images/hyyahweh.png" alt="Projeto WB Motors" />
+            </a>
+            <h3>HYYahweh</h3>
+            <p>Site da página gospel HYYAhweh, com foco em experiência de usuário e imersão no tema Gospel. Clique para acessar.</p>
+          </div>
+
+          <div class="card">
+            <a href="https://hr5automacao.com.br/" target="_blank">
+             <br><br><br><br><br> <img src="./assets/images/Imagem_do_WhatsApp_de_2025-11-10_à_s__20.43.11_9d6bd17f-removebg-preview.png" alt="Projeto Averix" />
+            </a>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <h3>HR5 Automação</h3>
+            <p>Site feito para a Empresa HR5 Automação LTDA. Clique para acessar e veja o site completo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato via WhatsApp -->
+    <section id="contato" class="section">
+      <div class="container contato-container">
+        <div class="contato-texto">
+          <h2>Entre em contato</h2>
+          <p>Quer conversar sobre um projeto ou parceria? Me chame diretamente no WhatsApp.</p>
+<br>
+          <a href="https://wa.me/5571984192934" target="_blank" class="whatsapp-btn">
+            <i class="ph ph-whatsapp-logo"></i>
+            Falar comigo
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="footer">
+    <div class="container">
+      <a href="https://www.instagram.com/jnte_ch/?__pwa=1" target="_blank"><i class="ph ph-instagram-logo"></i></a>
+      <a href="https://www.linkedin.com/in/jo%C3%A3o-alfredo-443b01307/" target="_blank"><i class="ph ph-linkedin-logo"></i></a>
+      <a href="https://github.com/joaoalfredo18" target="_blank"><i class="ph ph-github-logo"></i></a>
+    </div>
+    <p>© 2025 João Alfredo. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // Animações de rolagem
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add("visible");
+      });
+    });
+
+    document.querySelectorAll(".section, .card").forEach(el => observer.observe(el));
+
+    // Partículas
+    tsParticles.load("particles-js", {
+      background: { color: "#0f172a" },
+      particles: {
+        number: { value: 60 },
+        color: { value: "#38bdf8" },
+        shape: { type: "circle" },
+        opacity: { value: 0.4 },
+        size: { value: 3 },
+        move: { enable: true, speed: 1.2 },
+      },
+      interactivity: { events: { onHover: { enable: true, mode: "repulse" } }, modes: { repulse: { distance: 100 } } },
+    });
+  </script>
+</body>
+</html>
